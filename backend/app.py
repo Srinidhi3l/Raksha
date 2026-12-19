@@ -1,3 +1,4 @@
+
 from datetime import datetime
 
 from flask import Flask, request, jsonify
@@ -19,6 +20,7 @@ except ImportError as e:
             "shop_score": random.randint(50, 95),
         }
 
+
 try:
     from safety import save_feedback
 except ImportError:
@@ -34,21 +36,48 @@ def health():
     return jsonify({"status": "ok"})
 
 
+def get_point(body, names):
+    # names like ("start", "source", "origin", "from")
+    for name in names:
+        v = body.get(name)
+
+        if isinstance(v, dict):
+            lat = next((v[k] for k in ("lat", "latitude") if k in v), None)
+            lon = next((v[k] for k in ("lon", "lng", "longitude") if k in v), None)
+
+            if lat is not None and lon is not None:
+                return (float(lon), float(lat))
+
+        elif isinstance(v, str) and v.strip():
+            return geocode(v)
+
+    for name in names:
+        lat = body.get(name + "_lat")
+        lon = body.get(name + "_lon", body.get(name + "_lng"))
+
+        if lat is not None and lon is not None:
+            return (float(lon), float(lat))
+
+    return None
+
+
 @app.route("/api/routes", methods=["POST"])
 def routes():
     try:
         body = request.get_json(silent=True) or {}
+        print("ROUTES REQUEST BODY:", body)
 
-        if "start_lat" in body:
-            start = (body["start_lon"], body["start_lat"])
-            end = (body["end_lon"], body["end_lat"])
-        elif "start" in body and "end" in body:
-            start = geocode(body["start"])
-            end = geocode(body["end"])
-        else:
-            return jsonify({"error": "Send start_lat, start_lon, end_lat, end_lon"}), 400
+        start = get_point(body, ("start", "source", "origin", "from"))
+        end = get_point(body, ("end", "destination", "dest", "to"))
+
+        if start is None or end is None:
+            return jsonify({
+                "error": "Could not read start/end. Keys received: "
+                + ", ".join(body.keys())
+            }), 400
 
         result = get_routes(start, end)
+
         if not result:
             return jsonify({"error": "No routes found between these points"}), 404
 
@@ -56,6 +85,7 @@ def routes():
             r.update(get_safety(r["coords"]))
 
         best = max(result, key=lambda r: r["safety_score"])
+
         for r in result:
             r["recommended"] = (r is best)
 
@@ -81,6 +111,7 @@ def feedback():
         return jsonify({"error": "feedback module not available"}), 500
 
     ok = save_feedback(body.get("route_id"), rating, body.get("note", ""))
+
     if not ok:
         return jsonify({"error": "could not save feedback"}), 500
 
