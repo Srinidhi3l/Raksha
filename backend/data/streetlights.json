@@ -1,0 +1,218 @@
+[
+    {
+        "id": "node/11147525921",
+        "lat": 17.4409306,
+        "lon": 78.367666,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 11147525921
+    },
+    {
+        "id": "node/12507062688",
+        "lat": 17.4477157,
+        "lon": 78.3486489,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062688
+    },
+    {
+        "id": "node/12507062689",
+        "lat": 17.4475711,
+        "lon": 78.3488176,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062689
+    },
+    {
+        "id": "node/12507062690",
+        "lat": 17.4473414,
+        "lon": 78.3490887,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062690
+    },
+    {
+        "id": "node/12507062691",
+        "lat": 17.4471758,
+        "lon": 78.3492855,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062691
+    },
+    {
+        "id": "node/12507062692",
+        "lat": 17.447012,
+        "lon": 78.3494693,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062692
+    },
+    {
+        "id": "node/12507062693",
+        "lat": 17.446855,
+        "lon": 78.3496663,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062693
+    },
+    {
+        "id": "node/12507062694",
+        "lat": 17.4466966,
+        "lon": 78.3498578,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062694
+    },
+    {
+        "id": "node/12507062695",
+        "lat": 17.4465359,
+        "lon": 78.3500453,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062695
+    },
+    {
+        "id": "node/12507062696",
+        "lat": 17.4462175,
+        "lon": 78.3504152,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062696
+    },
+    {
+        "id": "node/12507062697",
+        "lat": 17.4460633,
+        "lon": 78.3505942,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062697
+    },
+    {
+        "id": "node/12507062698",
+        "lat": 17.4457534,
+        "lon": 78.3509597,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062698
+    },
+    {
+        "id": "node/12507062699",
+        "lat": 17.4459136,
+        "lon": 78.3507724,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12507062699
+    },
+    {
+        "id": "node/13198392352",
+        "lat": 17.4448823,
+        "lon": 78.3504427,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392352
+    },
+    {
+        "id": "node/13198392354",
+        "lat": 17.4447036,
+        "lon": 78.3502701,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392354
+    },
+    {
+        "id": "node/13198392355",
+        "lat": 17.4446244,
+        "lon": 78.3501586,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392355
+    },
+    {
+        "id": "node/13198392356",
+        "lat": 17.4445244,
+        "lon": 78.3500874,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392356
+    },
+    {
+        "id": "node/13198392361",
+        "lat": 17.4444967,
+        "lon": 78.3497029,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392361
+    },
+    {
+        "id": "node/13198392366",
+        "lat": 17.4447831,
+        "lon": 78.3493885,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392366
+    },
+    {
+        "id": "node/13198392369",
+        "lat": 17.4449098,
+        "lon": 78.3492004,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392369
+    },
+    {
+        "id": "node/13198392375",
+        "lat": 17.4450737,
+        "lon": 78.3489683,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392375
+    },
+    {
+        "id": "node/13198392384",
+        "lat": 17.4453504,
+        "lon": 78.3486441,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392384
+    },
+    {
+        "id": "node/13198392386",
+        "lat": 17.4459037,
+        "lon": 78.3489929,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392386
+    },
+    {
+        "id": "node/13198392397",
+        "lat": 17.446708,
+        "lon": 78.3492752,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392397
+    },
+    {
+        "id": "node/14335358412",
+        "lat": 17.4451668,
+        "lon": 78.3457652,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14335358412
+    },
+    {
+        "id": "node/14335358580",
+        "lat": 17.4460899,
+        "lon": 78.3488597,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14335358580
+    },
+    {
+        "id": "node/14335421146",
+        "lat": 17.4463585,
+        "lon": 78.3502331,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14335421146
+    }
+]

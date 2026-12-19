@@ -1,0 +1,5622 @@
+[
+    {
+        "id": "node/308971546",
+        "lat": 17.4473271,
+        "lon": 78.3634745,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 308971546,
+        "name": "Chhota Anjaiah Nagar",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/349002531",
+        "lat": 17.445824,
+        "lon": 78.3493093,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 349002531,
+        "name": "IIIT-H Library",
+        "proxy_types": {
+            "amenity": "library"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/349002533",
+        "lat": 17.4463091,
+        "lon": 78.3496782,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 349002533,
+        "name": "SBI",
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/942495902",
+        "lat": 17.4444859,
+        "lon": 78.3529879,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 942495902,
+        "name": "IDBI",
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1215782332",
+        "lat": 17.4445422,
+        "lon": 78.3536778,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1215782332,
+        "name": "DLF Bus stop near JNIB",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224523174",
+        "lat": 17.4433747,
+        "lon": 78.3624211,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224523174,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224523179",
+        "lat": 17.4535178,
+        "lon": 78.364084,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224523179,
+        "name": "Ambicare Hospital",
+        "proxy_types": {
+            "amenity": "hospital"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224523181",
+        "lat": 17.43926,
+        "lon": 78.3640519,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224523181,
+        "name": "Axis Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224523184",
+        "lat": 17.4436204,
+        "lon": 78.3625498,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224523184,
+        "name": null,
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224527813",
+        "lat": 17.4391462,
+        "lon": 78.3636441,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224527813,
+        "name": "Chicken kabab",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224527821",
+        "lat": 17.4389632,
+        "lon": 78.3642986,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224527821,
+        "name": "Punjabi Rasoi AC",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224549878",
+        "lat": 17.4414203,
+        "lon": 78.3585633,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224549878,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bar"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224549886",
+        "lat": 17.4415987,
+        "lon": 78.3581561,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224549886,
+        "name": "ICICI Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224549888",
+        "lat": 17.439503,
+        "lon": 78.3635448,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224549888,
+        "name": "Gachibowli",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224549896",
+        "lat": 17.4413077,
+        "lon": 78.3588154,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224549896,
+        "name": null,
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224549897",
+        "lat": 17.441046,
+        "lon": 78.3603475,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224549897,
+        "name": "Indra Nagar",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1224549901",
+        "lat": 17.4392089,
+        "lon": 78.3616271,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1224549901,
+        "name": null,
+        "proxy_types": {
+            "amenity": "kindergarten"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1623389085",
+        "lat": 17.4357658,
+        "lon": 78.3603085,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1623389085,
+        "name": "Sundarayya Vignana Kendram",
+        "proxy_types": {
+            "amenity": "library"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1699091338",
+        "lat": 17.4413689,
+        "lon": 78.3627758,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1699091338,
+        "name": "Rajiv Gandhi Nagar",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1720122633",
+        "lat": 17.4409616,
+        "lon": 78.360012,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1720122633,
+        "name": "Indra Nagar",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1753608441",
+        "lat": 17.4428658,
+        "lon": 78.3570147,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1753608441,
+        "name": "Indira Nagar HP Petrol Bunk",
+        "proxy_types": {
+            "amenity": "fuel"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1967910698",
+        "lat": 17.4385641,
+        "lon": 78.3643036,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1967910698,
+        "name": "Gachibowli",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1967910702",
+        "lat": 17.439004,
+        "lon": 78.3629707,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1967910702,
+        "name": "Gachibowli",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1985561804",
+        "lat": 17.4400243,
+        "lon": 78.3557675,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1985561804,
+        "name": "GPR Quarters",
+        "proxy_types": {
+            "amenity": "bus_station",
+            "public_transport": "station"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1985561809",
+        "lat": 17.4382485,
+        "lon": 78.3580736,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1985561809,
+        "name": "GPRA Quarters Enterance",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1985561832",
+        "lat": 17.4390647,
+        "lon": 78.3586328,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1985561832,
+        "name": "Gachibowli Post Office",
+        "proxy_types": {
+            "amenity": "post_office"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1985561838",
+        "lat": 17.4416129,
+        "lon": 78.3603276,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1985561838,
+        "name": "Indra Nagar Mosque",
+        "proxy_types": {
+            "amenity": "place_of_worship"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1985561843",
+        "lat": 17.4393096,
+        "lon": 78.3549913,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1985561843,
+        "name": "Kendirya Vidyalaya",
+        "proxy_types": {
+            "amenity": "school"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/1985561846",
+        "lat": 17.4409145,
+        "lon": 78.360695,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 1985561846,
+        "name": "Udupi Uphar",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2093444964",
+        "lat": 17.441271,
+        "lon": 78.358934,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2093444964,
+        "name": "Domino's",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2166591614",
+        "lat": 17.4494087,
+        "lon": 78.3484676,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2166591614,
+        "name": "Gachibowli Stadium",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2166860258",
+        "lat": 17.4502577,
+        "lon": 78.3470634,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2166860258,
+        "name": "Gachibowli Stadium",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2217968807",
+        "lat": 17.4413094,
+        "lon": 78.3600633,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2217968807,
+        "name": "State Bank Of India",
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2550415995",
+        "lat": 17.4419399,
+        "lon": 78.359374,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2550415995,
+        "name": "Manpasand Veg restaurant",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2714172218",
+        "lat": 17.4521229,
+        "lon": 78.3637319,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2714172218,
+        "name": "Anjaya Nagar",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2714190026",
+        "lat": 17.4371585,
+        "lon": 78.3601778,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2714190026,
+        "name": "Andhra Pradesh Academy of Land Information and Management",
+        "proxy_types": {
+            "office": "government"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2714209087",
+        "lat": 17.4377317,
+        "lon": 78.3517664,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2714209087,
+        "name": "Global Peace Auditorium",
+        "proxy_types": {
+            "amenity": "conference_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2922426320",
+        "lat": 17.4470073,
+        "lon": 78.3558955,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2922426320,
+        "name": "Liquidhub",
+        "proxy_types": {
+            "office": "it;company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/2957337541",
+        "lat": 17.4411629,
+        "lon": 78.3603222,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 2957337541,
+        "name": "Cafe Nandini",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/3382720701",
+        "lat": 17.4427741,
+        "lon": 78.3572702,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 3382720701,
+        "name": "KFC",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/3943151562",
+        "lat": 17.4414984,
+        "lon": 78.359597,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 3943151562,
+        "name": "Napasang restaurant",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/3978275009",
+        "lat": 17.4397782,
+        "lon": 78.3595258,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 3978275009,
+        "name": "UCO Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4331819832",
+        "lat": 17.4470568,
+        "lon": 78.356127,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4331819832,
+        "name": "Cognizant",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4427207789",
+        "lat": 17.4471333,
+        "lon": 78.3634464,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4427207789,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bar"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4700634991",
+        "lat": 17.4427907,
+        "lon": 78.3572026,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4700634991,
+        "name": "City bank ATM",
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4700641489",
+        "lat": 17.4428216,
+        "lon": 78.3571579,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4700641489,
+        "name": "Citibank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4705388498",
+        "lat": 17.4419203,
+        "lon": 78.3574274,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4705388498,
+        "name": null,
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4705388499",
+        "lat": 17.4418593,
+        "lon": 78.3575674,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4705388499,
+        "name": null,
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4705388500",
+        "lat": 17.4419765,
+        "lon": 78.3571717,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4705388500,
+        "name": "Sardarji's Dhaba",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4705398996",
+        "lat": 17.4419606,
+        "lon": 78.3573342,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4705398996,
+        "name": "Punjab National Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4705398998",
+        "lat": 17.442275,
+        "lon": 78.3564842,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4705398998,
+        "name": "Paradise",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4705434590",
+        "lat": 17.4418782,
+        "lon": 78.3575285,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4705434590,
+        "name": "ICICI Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4705439089",
+        "lat": 17.4420207,
+        "lon": 78.3572301,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4705439089,
+        "name": "Subway",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4729069195",
+        "lat": 17.4426522,
+        "lon": 78.3556084,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4729069195,
+        "name": "Target Fitness",
+        "proxy_types": {
+            "leisure": "fitness_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4729107489",
+        "lat": 17.4426308,
+        "lon": 78.355663,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4729107489,
+        "name": "Cafe Coffee Day",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4729118789",
+        "lat": 17.4427579,
+        "lon": 78.3557117,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4729118789,
+        "name": "Olive Kitchen",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4729119789",
+        "lat": 17.4428005,
+        "lon": 78.3552166,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4729119789,
+        "name": "Diner's Pavilion",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4736930768",
+        "lat": 17.4470188,
+        "lon": 78.3475412,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4736930768,
+        "name": "Yuktahar Mess",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/4769496365",
+        "lat": 17.4413364,
+        "lon": 78.3600412,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 4769496365,
+        "name": "State Bank of India",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5299367317",
+        "lat": 17.4488131,
+        "lon": 78.3570817,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5299367317,
+        "name": "Apollo Pharmacy",
+        "proxy_types": {
+            "amenity": "pharmacy"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5391687983",
+        "lat": 17.4357959,
+        "lon": 78.3600542,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5391687983,
+        "name": "Auto Rox",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5392757277",
+        "lat": 17.4358766,
+        "lon": 78.3612831,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5392757277,
+        "name": "Perceptive Analytics Pvt. Ltd.",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5392760582",
+        "lat": 17.4352602,
+        "lon": 78.3607229,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5392760582,
+        "name": "Dolphin Swimming Pool",
+        "proxy_types": {
+            "leisure": "swimming_pool"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5393753182",
+        "lat": 17.4353832,
+        "lon": 78.360194,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5393753182,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5404824143",
+        "lat": 17.4359971,
+        "lon": 78.3600653,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5404824143,
+        "name": "SVK canteen",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5404979146",
+        "lat": 17.4428499,
+        "lon": 78.3553648,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5404979146,
+        "name": "Banquets",
+        "proxy_types": {
+            "amenity": "townhall"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405036288",
+        "lat": 17.4416875,
+        "lon": 78.3597619,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405036288,
+        "name": "Indian Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405036289",
+        "lat": 17.4360679,
+        "lon": 78.3602798,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405036289,
+        "name": "Dadasaheb phalke school of film studios",
+        "proxy_types": {
+            "office": "educational_institution"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405036291",
+        "lat": 17.439975,
+        "lon": 78.3633183,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405036291,
+        "name": "Yes bank Atm",
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405051291",
+        "lat": 17.4383112,
+        "lon": 78.3645878,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405051291,
+        "name": "GHMC ANNAPURNA",
+        "proxy_types": {
+            "amenity": "food_court"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405052395",
+        "lat": 17.4455592,
+        "lon": 78.3519362,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405052395,
+        "name": "Bustop",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405052533",
+        "lat": 17.4401622,
+        "lon": 78.3611624,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405052533,
+        "name": "Temple",
+        "proxy_types": {
+            "amenity": "place_of_worship"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405053721",
+        "lat": 17.4446226,
+        "lon": 78.3527923,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405053721,
+        "name": "IDBI Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405054121",
+        "lat": 17.4408039,
+        "lon": 78.3602769,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405054121,
+        "name": "Chicken pakodi",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405054242",
+        "lat": 17.444758,
+        "lon": 78.3529286,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405054242,
+        "name": "JNIBF",
+        "proxy_types": {
+            "office": "educational_institution"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055071",
+        "lat": 17.4382434,
+        "lon": 78.3630264,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055071,
+        "name": "Women police station",
+        "proxy_types": {
+            "amenity": "police"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055072",
+        "lat": 17.4417982,
+        "lon": 78.3577844,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055072,
+        "name": "Domino's",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055292",
+        "lat": 17.4462246,
+        "lon": 78.3512325,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055292,
+        "name": "IIIT Bus stop1",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055302",
+        "lat": 17.4417124,
+        "lon": 78.3579309,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055302,
+        "name": "Eskimos",
+        "proxy_types": {
+            "amenity": "ice_cream"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055429",
+        "lat": 17.4475097,
+        "lon": 78.3549186,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055429,
+        "name": "DLF park",
+        "proxy_types": {
+            "office": "it"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055430",
+        "lat": 17.4458549,
+        "lon": 78.3519936,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055430,
+        "name": "Gachibowli traffic police station",
+        "proxy_types": {
+            "amenity": "police"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055453",
+        "lat": 17.4426689,
+        "lon": 78.3571426,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055453,
+        "name": "Simply south",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055552",
+        "lat": 17.4431312,
+        "lon": 78.3548203,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055552,
+        "name": "Cibo house",
+        "proxy_types": {
+            "amenity": "food_court"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055553",
+        "lat": 17.4408024,
+        "lon": 78.3607926,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055553,
+        "name": "Gachibowli flyover bustop",
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055776",
+        "lat": 17.4422328,
+        "lon": 78.3587144,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055776,
+        "name": "Himagiri Hospital",
+        "proxy_types": {
+            "amenity": "hospital"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405055778",
+        "lat": 17.4411047,
+        "lon": 78.3604226,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405055778,
+        "name": "ICICI Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056027",
+        "lat": 17.4411479,
+        "lon": 78.3603676,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056027,
+        "name": "ICICI bank",
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056141",
+        "lat": 17.4428929,
+        "lon": 78.3554372,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056141,
+        "name": "Cream stone",
+        "proxy_types": {
+            "amenity": "ice_cream"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056143",
+        "lat": 17.4414476,
+        "lon": 78.3589374,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056143,
+        "name": "Pizza Hut",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056144",
+        "lat": 17.4408212,
+        "lon": 78.3602366,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056144,
+        "name": "Bismilla chicken centre",
+        "proxy_types": {
+            "amenity": "food_court"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056231",
+        "lat": 17.4424212,
+        "lon": 78.3564904,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056231,
+        "name": "Paradise",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056232",
+        "lat": 17.4415779,
+        "lon": 78.3585643,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056232,
+        "name": "Rock deal restaurant  and bar",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056233",
+        "lat": 17.4410953,
+        "lon": 78.3598941,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056233,
+        "name": "Hot chips",
+        "proxy_types": {
+            "amenity": "food_court"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056315",
+        "lat": 17.4410918,
+        "lon": 78.3605047,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056315,
+        "name": "Santosh dhaba",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056430",
+        "lat": 17.4431052,
+        "lon": 78.3547759,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056430,
+        "name": "Gym",
+        "proxy_types": {
+            "leisure": "fitness_station"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056431",
+        "lat": 17.442773,
+        "lon": 78.3556843,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056431,
+        "name": "Cafe Coffee Day",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056432",
+        "lat": 17.4415787,
+        "lon": 78.3580621,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056432,
+        "name": "Choclate room",
+        "proxy_types": {
+            "amenity": "ice_cream"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056433",
+        "lat": 17.4413816,
+        "lon": 78.3594294,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056433,
+        "name": "Apollo Pharmacy",
+        "proxy_types": {
+            "amenity": "pharmacy"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405056435",
+        "lat": 17.4367923,
+        "lon": 78.3618941,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405056435,
+        "name": "Centre of good governance",
+        "proxy_types": {
+            "office": "government"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405059179",
+        "lat": 17.4375731,
+        "lon": 78.3619418,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405059179,
+        "name": "Sai-Gopichand Badminton Academy",
+        "proxy_types": {
+            "leisure": "sports_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405059602",
+        "lat": 17.439886,
+        "lon": 78.363404,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405059602,
+        "name": null,
+        "proxy_types": {
+            "public_transport": "platform",
+            "highway": "bus_stop"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405059611",
+        "lat": 17.4443054,
+        "lon": 78.3627759,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405059611,
+        "name": "Allahabad bank",
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405059614",
+        "lat": 17.4458015,
+        "lon": 78.3629119,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405059614,
+        "name": "Dymes engineers pvt ltd",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405059616",
+        "lat": 17.4464989,
+        "lon": 78.3632853,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405059616,
+        "name": "Santosh family dhaba",
+        "proxy_types": {
+            "amenity": "food_court"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405059618",
+        "lat": 17.4483523,
+        "lon": 78.3631298,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405059618,
+        "name": "The platina",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405060691",
+        "lat": 17.4395223,
+        "lon": 78.3638742,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405060691,
+        "name": "Chak de restaurant",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5405060917",
+        "lat": 17.4447428,
+        "lon": 78.3628972,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5405060917,
+        "name": "Axis bank",
+        "proxy_types": {
+            "amenity": "atm"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5469029529",
+        "lat": 17.4359743,
+        "lon": 78.3604038,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5469029529,
+        "name": "Swecha Office",
+        "proxy_types": {
+            "office": "ngo"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5625457796",
+        "lat": 17.4368007,
+        "lon": 78.3609606,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5625457796,
+        "name": "National Institute of Urban Management",
+        "proxy_types": {
+            "amenity": "college"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/5826347075",
+        "lat": 17.4414246,
+        "lon": 78.3598766,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 5826347075,
+        "name": "ManiChandana Restaurant",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6036830618",
+        "lat": 17.4497953,
+        "lon": 78.3635491,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6036830618,
+        "name": "Hyderabadi dawat",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6036883486",
+        "lat": 17.4429689,
+        "lon": 78.357398,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6036883486,
+        "name": "Absolute barbeque (ab's)",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6241203807",
+        "lat": 17.435523,
+        "lon": 78.3604923,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6241203807,
+        "name": "SVK Amphitheater",
+        "proxy_types": {
+            "amenity": "theatre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6501447999",
+        "lat": 17.4479993,
+        "lon": 78.3599578,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6501447999,
+        "name": "JRD Interiors India Private Limited",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6537360032",
+        "lat": 17.4506967,
+        "lon": 78.3640308,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6537360032,
+        "name": "Rajitha Hospital",
+        "proxy_types": {
+            "amenity": "hospital"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6548854401",
+        "lat": 17.4497269,
+        "lon": 78.3672388,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6548854401,
+        "name": "Kakatiya Hospital",
+        "proxy_types": {
+            "amenity": "hospital"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6585739364",
+        "lat": 17.4429219,
+        "lon": 78.3572916,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6585739364,
+        "name": "ThoughtWorks India Pvt. Ltd.",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6656722794",
+        "lat": 17.4516626,
+        "lon": 78.365913,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6656722794,
+        "name": "SubCentre Gachibowli (Urban)",
+        "proxy_types": {
+            "amenity": "health_post"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6771713703",
+        "lat": 17.457321,
+        "lon": 78.3634764,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6771713703,
+        "name": "AMB Cinemas",
+        "proxy_types": {
+            "amenity": "cinema"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6829520560",
+        "lat": 17.4472389,
+        "lon": 78.3556236,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6829520560,
+        "name": "krishnalLogic Technologies",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6834326986",
+        "lat": 17.4406799,
+        "lon": 78.3634989,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6834326986,
+        "name": "Amar Dental Clinic",
+        "proxy_types": {
+            "amenity": "clinic"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6864339528",
+        "lat": 17.4430817,
+        "lon": 78.3589611,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6864339528,
+        "name": "Urban County Community Gym",
+        "proxy_types": {
+            "leisure": "fitness_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6864399992",
+        "lat": 17.4437602,
+        "lon": 78.3586988,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6864399992,
+        "name": "Hi-Tech Bawarchi Multi Cuisine Restaurant",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6887537051",
+        "lat": 17.4473349,
+        "lon": 78.3686219,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6887537051,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6934788932",
+        "lat": 17.4492642,
+        "lon": 78.3519665,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6934788932,
+        "name": "tata consultancy",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6935209017",
+        "lat": 17.4487338,
+        "lon": 78.3509973,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6935209017,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bicycle_parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6935318131",
+        "lat": 17.4402465,
+        "lon": 78.361869,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6935318131,
+        "name": "Rams",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6982568886",
+        "lat": 17.4399027,
+        "lon": 78.363732,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6982568886,
+        "name": "ZARA Hi-Fi",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6982568887",
+        "lat": 17.4484432,
+        "lon": 78.3602756,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6982568887,
+        "name": "Y9 Cafe & Restuarant",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/6982568985",
+        "lat": 17.4398106,
+        "lon": 78.3631844,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 6982568985,
+        "name": "State Bank of India",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7010429411",
+        "lat": 17.4576504,
+        "lon": 78.3634724,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7010429411,
+        "name": "Spar Kitchen",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7043416947",
+        "lat": 17.4507279,
+        "lon": 78.3642689,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7043416947,
+        "name": "Samskruthi Hotel",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7066081505",
+        "lat": 17.4522209,
+        "lon": 78.3627119,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7066081505,
+        "name": "Platinum",
+        "proxy_types": {
+            "amenity": "cinema"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7066081507",
+        "lat": 17.4497262,
+        "lon": 78.3641927,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7066081507,
+        "name": "Cafe Coffee Day",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7085637779",
+        "lat": 17.4472436,
+        "lon": 78.3560264,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7085637779,
+        "name": "GlobalLogic",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7123865288",
+        "lat": 17.4526995,
+        "lon": 78.3632696,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7123865288,
+        "name": "10 Downing Street",
+        "proxy_types": {
+            "amenity": "pub"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7243980108",
+        "lat": 17.4397977,
+        "lon": 78.3594581,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7243980108,
+        "name": "Telangana state bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7243980109",
+        "lat": 17.4409549,
+        "lon": 78.3598439,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7243980109,
+        "name": "Apollo Pharmacy",
+        "proxy_types": {
+            "amenity": "pharmacy"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7611061441",
+        "lat": 17.4576146,
+        "lon": 78.3645591,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7611061441,
+        "name": "Taco Bell",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7611073999",
+        "lat": 17.4575081,
+        "lon": 78.364418,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7611073999,
+        "name": "Cafe Coffee Day",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/7721071786",
+        "lat": 17.4572696,
+        "lon": 78.3643728,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 7721071786,
+        "name": "McDonald's",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/8759381105",
+        "lat": 17.4507108,
+        "lon": 78.3631503,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 8759381105,
+        "name": "Praba's VCare Health Clinic (P) Ltd, Gachibowli",
+        "proxy_types": {
+            "amenity": "hospital"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/9803882481",
+        "lat": 17.4496549,
+        "lon": 78.3635165,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 9803882481,
+        "name": "Starbucks",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/9803882486",
+        "lat": 17.4463392,
+        "lon": 78.3642127,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 9803882486,
+        "name": "PVR Cinemas",
+        "proxy_types": {
+            "amenity": "cinema"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/9803882488",
+        "lat": 17.4461437,
+        "lon": 78.3640624,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 9803882488,
+        "name": "Barista",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/9803882494",
+        "lat": 17.4526175,
+        "lon": 78.3632614,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 9803882494,
+        "name": "Dunkin'",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/9958221196",
+        "lat": 17.449277,
+        "lon": 78.3639805,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 9958221196,
+        "name": "Udipi's Aahar",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/10150942414",
+        "lat": 17.4605484,
+        "lon": 78.3547514,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 10150942414,
+        "name": null,
+        "proxy_types": {
+            "amenity": "hospital"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/10150942416",
+        "lat": 17.4603438,
+        "lon": 78.3545874,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 10150942416,
+        "name": null,
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/10150963018",
+        "lat": 17.4599986,
+        "lon": 78.3553882,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 10150963018,
+        "name": "900 Degree Brick Oven Pizza",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/10279728140",
+        "lat": 17.4473795,
+        "lon": 78.3559499,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 10279728140,
+        "name": "Hindhuja Global Solutions",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/10786592724",
+        "lat": 17.4523593,
+        "lon": 78.3628041,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 10786592724,
+        "name": "Euclid Innovations",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/11034016463",
+        "lat": 17.4470335,
+        "lon": 78.3686455,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 11034016463,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/11730656638",
+        "lat": 17.4518424,
+        "lon": 78.3655372,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 11730656638,
+        "name": "Dosa Street",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/11771783686",
+        "lat": 17.4435999,
+        "lon": 78.3683799,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 11771783686,
+        "name": "HDFC Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/11888895469",
+        "lat": 17.4436873,
+        "lon": 78.3585138,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 11888895469,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/11954599614",
+        "lat": 17.461021,
+        "lon": 78.354291,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 11954599614,
+        "name": "Sriramnagar II (Main)",
+        "proxy_types": {
+            "amenity": "childcare"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/11974537551",
+        "lat": 17.4525518,
+        "lon": 78.365905,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 11974537551,
+        "name": "Anjaiah Nagar I",
+        "proxy_types": {
+            "amenity": "childcare"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/12073102254",
+        "lat": 17.4457188,
+        "lon": 78.3487892,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12073102254,
+        "name": "Lab of Spatial Informatics (LSI)",
+        "proxy_types": {
+            "office": "educational_institution"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/12685116397",
+        "lat": 17.4570999,
+        "lon": 78.3612862,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 12685116397,
+        "name": "botanical garden parking",
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13088224018",
+        "lat": 17.4411442,
+        "lon": 78.3588597,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13088224018,
+        "name": "juices and fast food",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13088335494",
+        "lat": 17.4401231,
+        "lon": 78.359664,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13088335494,
+        "name": "siri womens pg",
+        "proxy_types": {
+            "amenity": "place_of_worship"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198367701",
+        "lat": 17.4422262,
+        "lon": 78.3568595,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198367701,
+        "name": "Karachi Bakery",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198367702",
+        "lat": 17.4421906,
+        "lon": 78.356953,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198367702,
+        "name": "Patiala Plate",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392342",
+        "lat": 17.4456581,
+        "lon": 78.3509337,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392342,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392348",
+        "lat": 17.4452125,
+        "lon": 78.3506194,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392348,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392349",
+        "lat": 17.4451983,
+        "lon": 78.3506233,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392349,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392350",
+        "lat": 17.4450249,
+        "lon": 78.3504236,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392350,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392351",
+        "lat": 17.4450591,
+        "lon": 78.3504771,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392351,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392353",
+        "lat": 17.4449412,
+        "lon": 78.3503899,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392353,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392376",
+        "lat": 17.4451067,
+        "lon": 78.3490221,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392376,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392378",
+        "lat": 17.44523,
+        "lon": 78.3489495,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392378,
+        "name": null,
+        "proxy_types": {
+            "amenity": "fixme"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392381",
+        "lat": 17.447768,
+        "lon": 78.3484497,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392381,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392382",
+        "lat": 17.4452558,
+        "lon": 78.3487838,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392382,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392383",
+        "lat": 17.4452782,
+        "lon": 78.3487726,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392383,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392389",
+        "lat": 17.4460207,
+        "lon": 78.34882,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392389,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392390",
+        "lat": 17.4462688,
+        "lon": 78.3488646,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392390,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392391",
+        "lat": 17.4462162,
+        "lon": 78.3489623,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392391,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392392",
+        "lat": 17.4462238,
+        "lon": 78.3489629,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392392,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392393",
+        "lat": 17.4462398,
+        "lon": 78.3489589,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392393,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392395",
+        "lat": 17.4466018,
+        "lon": 78.3493048,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392395,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392396",
+        "lat": 17.4466084,
+        "lon": 78.3492851,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392396,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198392399",
+        "lat": 17.4468891,
+        "lon": 78.3494231,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198392399,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198421301",
+        "lat": 17.4469945,
+        "lon": 78.349321,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198421301,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13198421303",
+        "lat": 17.4452168,
+        "lon": 78.3489269,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13198421303,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13205152529",
+        "lat": 17.4479137,
+        "lon": 78.347718,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13205152529,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13205152530",
+        "lat": 17.4478808,
+        "lon": 78.3477326,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13205152530,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13205152531",
+        "lat": 17.4478808,
+        "lon": 78.3477326,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13205152531,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13205152532",
+        "lat": 17.4478589,
+        "lon": 78.3477152,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13205152532,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273677625",
+        "lat": 17.455341,
+        "lon": 78.3611084,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273677625,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273707554",
+        "lat": 17.4581435,
+        "lon": 78.3578615,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273707554,
+        "name": null,
+        "proxy_types": {
+            "amenity": "ticket_validator"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273708485",
+        "lat": 17.4549978,
+        "lon": 78.3602578,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273708485,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273708487",
+        "lat": 17.4583316,
+        "lon": 78.355582,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273708487,
+        "name": null,
+        "proxy_types": {
+            "amenity": "drinking_water"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273709258",
+        "lat": 17.4555786,
+        "lon": 78.3614104,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273709258,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273719583",
+        "lat": 17.4563851,
+        "lon": 78.3603676,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273719583,
+        "name": null,
+        "proxy_types": {
+            "amenity": "fountain"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273719584",
+        "lat": 17.4587106,
+        "lon": 78.3547976,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273719584,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273721761",
+        "lat": 17.4550968,
+        "lon": 78.3621943,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273721761,
+        "name": null,
+        "proxy_types": {
+            "amenity": "shelter"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273724169",
+        "lat": 17.4552393,
+        "lon": 78.3626424,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273724169,
+        "name": null,
+        "proxy_types": {
+            "amenity": "shelter"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273731538",
+        "lat": 17.4588243,
+        "lon": 78.354782,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273731538,
+        "name": null,
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273731678",
+        "lat": 17.4562405,
+        "lon": 78.3613206,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273731678,
+        "name": null,
+        "proxy_types": {
+            "amenity": "water_point"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273734778",
+        "lat": 17.4559499,
+        "lon": 78.3627546,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273734778,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273735147",
+        "lat": 17.4551994,
+        "lon": 78.3606737,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273735147,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273735516",
+        "lat": 17.4559874,
+        "lon": 78.3601744,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273735516,
+        "name": null,
+        "proxy_types": {
+            "amenity": "shelter"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273737257",
+        "lat": 17.4544774,
+        "lon": 78.3616678,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273737257,
+        "name": null,
+        "proxy_types": {
+            "amenity": "shelter"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273738340",
+        "lat": 17.4553702,
+        "lon": 78.3600707,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273738340,
+        "name": null,
+        "proxy_types": {
+            "leisure": "playground"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273738650",
+        "lat": 17.4582132,
+        "lon": 78.3553616,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273738650,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273739147",
+        "lat": 17.4557616,
+        "lon": 78.3631577,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273739147,
+        "name": null,
+        "proxy_types": {
+            "amenity": "taxi"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273739351",
+        "lat": 17.4549551,
+        "lon": 78.3611717,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273739351,
+        "name": null,
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273739353",
+        "lat": 17.4558823,
+        "lon": 78.3612389,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273739353,
+        "name": null,
+        "proxy_types": {
+            "amenity": "shelter"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273739707",
+        "lat": 17.4554137,
+        "lon": 78.3610056,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273739707,
+        "name": null,
+        "proxy_types": {
+            "amenity": "drinking_water"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273740617",
+        "lat": 17.4549983,
+        "lon": 78.3608009,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273740617,
+        "name": null,
+        "proxy_types": {
+            "amenity": "shelter"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13273746938",
+        "lat": 17.4548663,
+        "lon": 78.3619715,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13273746938,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285111310",
+        "lat": 17.4468562,
+        "lon": 78.3533385,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285111310,
+        "name": "Under The Stars",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285111311",
+        "lat": 17.4471736,
+        "lon": 78.3537962,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285111311,
+        "name": "HDFC Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248835",
+        "lat": 17.4488553,
+        "lon": 78.356489,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248835,
+        "name": null,
+        "proxy_types": {
+            "amenity": "post_office"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248836",
+        "lat": 17.4485112,
+        "lon": 78.3566326,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248836,
+        "name": "Subhodayam Tiffins",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248838",
+        "lat": 17.4488664,
+        "lon": 78.3573731,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248838,
+        "name": "Sri Vindha Tiffins",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248839",
+        "lat": 17.4484894,
+        "lon": 78.3580517,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248839,
+        "name": "Iron Kingdom Gym",
+        "proxy_types": {
+            "leisure": "fitness_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248840",
+        "lat": 17.4484906,
+        "lon": 78.3588434,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248840,
+        "name": "Mojo Pizza",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248841",
+        "lat": 17.4485266,
+        "lon": 78.3591506,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248841,
+        "name": "Austin Fitness",
+        "proxy_types": {
+            "leisure": "fitness_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248842",
+        "lat": 17.4484768,
+        "lon": 78.3591308,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248842,
+        "name": "Palleturi Dosa",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248843",
+        "lat": 17.4485142,
+        "lon": 78.3595654,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248843,
+        "name": "Bank of Baroda",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248845",
+        "lat": 17.4484875,
+        "lon": 78.3601297,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248845,
+        "name": "Chai Kings",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248846",
+        "lat": 17.4482414,
+        "lon": 78.3605759,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248846,
+        "name": "Pi Health Hospital",
+        "proxy_types": {
+            "amenity": "hospital"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248847",
+        "lat": 17.4486131,
+        "lon": 78.3608508,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248847,
+        "name": "Haryansh Pharmacy",
+        "proxy_types": {
+            "amenity": "pharmacy"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248849",
+        "lat": 17.4485611,
+        "lon": 78.3610651,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248849,
+        "name": "MedPlus",
+        "proxy_types": {
+            "amenity": "pharmacy"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248850",
+        "lat": 17.4480536,
+        "lon": 78.3611554,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248850,
+        "name": "Iron Hill Cafe",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248851",
+        "lat": 17.4482083,
+        "lon": 78.3623513,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248851,
+        "name": "Punjab National Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13285248854",
+        "lat": 17.4481352,
+        "lon": 78.3627264,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13285248854,
+        "name": "Ambitus Kinder World",
+        "proxy_types": {
+            "amenity": "kindergarten"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13286692266",
+        "lat": 17.4448989,
+        "lon": 78.3502757,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13286692266,
+        "name": null,
+        "proxy_types": {
+            "amenity": "motorcycle_parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13287712049",
+        "lat": 17.45106,
+        "lon": 78.3688985,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13287712049,
+        "name": null,
+        "proxy_types": {
+            "amenity": "place_of_worship"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13287712051",
+        "lat": 17.4510666,
+        "lon": 78.3689889,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13287712051,
+        "name": "Madina Hotel",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13347811652",
+        "lat": 17.4393634,
+        "lon": 78.3502856,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13347811652,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13347811666",
+        "lat": 17.4395367,
+        "lon": 78.3494071,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13347811666,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13351155604",
+        "lat": 17.4495268,
+        "lon": 78.3616749,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13351155604,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13351155611",
+        "lat": 17.449083,
+        "lon": 78.3604735,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13351155611,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13351155616",
+        "lat": 17.4498767,
+        "lon": 78.3621238,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13351155616,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13352548717",
+        "lat": 17.4491547,
+        "lon": 78.3610782,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13352548717,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13352624426",
+        "lat": 17.447313,
+        "lon": 78.3679984,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13352624426,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking_entrance"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620840458",
+        "lat": 17.4472951,
+        "lon": 78.348044,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620840458,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620872098",
+        "lat": 17.4470598,
+        "lon": 78.3479862,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620872098,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620878679",
+        "lat": 17.4473781,
+        "lon": 78.3481081,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620878679,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620888507",
+        "lat": 17.4474217,
+        "lon": 78.3481448,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620888507,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620889281",
+        "lat": 17.4471865,
+        "lon": 78.3479445,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620889281,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620896620",
+        "lat": 17.4470503,
+        "lon": 78.3479735,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620896620,
+        "name": null,
+        "proxy_types": {
+            "amenity": "recycling"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620905842",
+        "lat": 17.4465733,
+        "lon": 78.3474144,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620905842,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620906359",
+        "lat": 17.4467068,
+        "lon": 78.3475426,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620906359,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620906360",
+        "lat": 17.4465334,
+        "lon": 78.3473685,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620906360,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620912616",
+        "lat": 17.4458532,
+        "lon": 78.3467209,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620912616,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620917337",
+        "lat": 17.4464763,
+        "lon": 78.3473092,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620917337,
+        "name": null,
+        "proxy_types": {
+            "amenity": "bench"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13620919242",
+        "lat": 17.4465417,
+        "lon": 78.3474955,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13620919242,
+        "name": null,
+        "proxy_types": {
+            "amenity": "waste_basket"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13849668773",
+        "lat": 17.4457629,
+        "lon": 78.3487299,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13849668773,
+        "name": "Software Engineering Research Centre",
+        "proxy_types": {
+            "office": "research"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/13951297565",
+        "lat": 17.4457763,
+        "lon": 78.348846,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 13951297565,
+        "name": "Precog",
+        "proxy_types": {
+            "office": "research"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14004355201",
+        "lat": 17.4458312,
+        "lon": 78.3487799,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14004355201,
+        "name": "Human Sciences Research Centre",
+        "proxy_types": {
+            "amenity": "university"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14208969543",
+        "lat": 17.4470578,
+        "lon": 78.3477024,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14208969543,
+        "name": "Kadamba Mess",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14320597782",
+        "lat": 17.4421985,
+        "lon": 78.3583011,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14320597782,
+        "name": "Kindle Clinics",
+        "proxy_types": {
+            "amenity": "doctors"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14330356741",
+        "lat": 17.4470538,
+        "lon": 78.3475156,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14330356741,
+        "name": "Yoga Hall",
+        "proxy_types": {
+            "leisure": "fitness_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14335421060",
+        "lat": 17.4477573,
+        "lon": 78.3478202,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14335421060,
+        "name": "Mandrus",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14335421061",
+        "lat": 17.4477942,
+        "lon": 78.347787,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14335421061,
+        "name": "Dammam's Tea Stall",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14335618063",
+        "lat": 17.446189,
+        "lon": 78.3492531,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14335618063,
+        "name": "Vindhya Juice Canteen",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14420033009",
+        "lat": 17.4448982,
+        "lon": 78.3458923,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14420033009,
+        "name": null,
+        "proxy_types": {
+            "amenity": "drinking_water"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14420033010",
+        "lat": 17.4449049,
+        "lon": 78.3459537,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14420033010,
+        "name": null,
+        "proxy_types": {
+            "amenity": "vending_machine"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "node/14493986917",
+        "lat": 17.44081,
+        "lon": 78.36395,
+        "source": "OpenStreetMap",
+        "osm_type": "node",
+        "osm_id": 14493986917,
+        "name": "Delhivery Courier and Cargo",
+        "proxy_types": {
+            "office": "courier"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "relation/8821653",
+        "lat": 17.44487035,
+        "lon": 78.3421386837974,
+        "source": "OpenStreetMap",
+        "osm_type": "relation",
+        "osm_id": 8821653,
+        "name": null,
+        "proxy_types": {
+            "leisure": "track"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "relation/9133272",
+        "lat": 17.44625005,
+        "lon": 78.34376323235102,
+        "source": "OpenStreetMap",
+        "osm_type": "relation",
+        "osm_id": 9133272,
+        "name": null,
+        "proxy_types": {
+            "leisure": "track"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "relation/11902466",
+        "lat": 17.44317895,
+        "lon": 78.36600775856918,
+        "source": "OpenStreetMap",
+        "osm_type": "relation",
+        "osm_id": 11902466,
+        "name": "AIG HOSPITALS",
+        "proxy_types": {
+            "amenity": "hospital"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "relation/21817230",
+        "lat": 17.4468268,
+        "lon": 78.34711457376409,
+        "source": "OpenStreetMap",
+        "osm_type": "relation",
+        "osm_id": 21817230,
+        "name": "Kadamba Nivas (New Boys Hostel)",
+        "proxy_types": {
+            "amenity": "student_accommodation"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "relation/21817232",
+        "lat": 17.4474349,
+        "lon": 78.34795882171298,
+        "source": "OpenStreetMap",
+        "osm_type": "relation",
+        "osm_id": 21817232,
+        "name": "Parijat Nivas Main Block",
+        "proxy_types": {
+            "amenity": "student_accommodation"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/29124485",
+        "lat": 17.4547715,
+        "lon": 78.35723177572335,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 29124485,
+        "name": "Botanical Gardens",
+        "proxy_types": {
+            "leisure": "garden"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/31355320",
+        "lat": 17.4451886,
+        "lon": 78.34834785503163,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 31355320,
+        "name": "International Institute of Information Technology, Hyderabad",
+        "proxy_types": {
+            "amenity": "university"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/96346275",
+        "lat": 17.4447285,
+        "lon": 78.3457130346768,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 96346275,
+        "name": "Palash Mess",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/116074737",
+        "lat": 17.45566995,
+        "lon": 78.36185861009623,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 116074737,
+        "name": null,
+        "proxy_types": {
+            "leisure": "boating"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/116087831",
+        "lat": 17.4481319,
+        "lon": 78.34643987725616,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 116087831,
+        "name": "Aquatics Complex",
+        "proxy_types": {
+            "leisure": "stadium"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/116087840",
+        "lat": 17.4482651,
+        "lon": 78.34644502319915,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 116087840,
+        "name": null,
+        "proxy_types": {
+            "leisure": "swimming_pool"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/157047739",
+        "lat": 17.447701799999997,
+        "lon": 78.34810345520191,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 157047739,
+        "name": "BB Ground",
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/163681695",
+        "lat": 17.4420324,
+        "lon": 78.35594638765987,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 163681695,
+        "name": "Sri Padmavathi Venkateshwara Temple",
+        "proxy_types": {
+            "amenity": "place_of_worship"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/163681696",
+        "lat": 17.442327249999998,
+        "lon": 78.35623721509202,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 163681696,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/163681697",
+        "lat": 17.4418739,
+        "lon": 78.35628397505454,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 163681697,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/187918699",
+        "lat": 17.4383809,
+        "lon": 78.35674949000759,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 187918699,
+        "name": "GPRA Park",
+        "proxy_types": {
+            "leisure": "playground"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/187918702",
+        "lat": 17.43859285,
+        "lon": 78.349091072613,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 187918702,
+        "name": "Pulela Gopichand Badminton Academy",
+        "proxy_types": {
+            "leisure": "sports_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/188020953",
+        "lat": 17.44131205,
+        "lon": 78.3574343069073,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 188020953,
+        "name": null,
+        "proxy_types": {
+            "leisure": "playground"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/211070671",
+        "lat": 17.448649850000002,
+        "lon": 78.34643267122783,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 211070671,
+        "name": null,
+        "proxy_types": {
+            "leisure": "swimming_pool"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/211229387",
+        "lat": 17.44201585,
+        "lon": 78.35618177546681,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 211229387,
+        "name": "Haniman Temple",
+        "proxy_types": {
+            "amenity": "place_of_worship"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/240775647",
+        "lat": 17.44674595,
+        "lon": 78.34845188479159,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 240775647,
+        "name": "Football Ground",
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342042093",
+        "lat": 17.445515399999998,
+        "lon": 78.36700126942549,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342042093,
+        "name": null,
+        "proxy_types": {
+            "leisure": "garden"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342257726",
+        "lat": 17.4427759,
+        "lon": 78.3448663,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342257726,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342257727",
+        "lat": 17.442341499999998,
+        "lon": 78.34589485000001,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342257727,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342257728",
+        "lat": 17.441918700000002,
+        "lon": 78.34688685,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342257728,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342257729",
+        "lat": 17.4427627,
+        "lon": 78.3466796970825,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342257729,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342257730",
+        "lat": 17.4414712,
+        "lon": 78.34791560023382,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342257730,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342258095",
+        "lat": 17.4407528,
+        "lon": 78.34529365196045,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342258095,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342258391",
+        "lat": 17.4409452,
+        "lon": 78.346763398724,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342258391,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342258392",
+        "lat": 17.44142145,
+        "lon": 78.34563744694591,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342258392,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342258401",
+        "lat": 17.4398525,
+        "lon": 78.3463320091853,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342258401,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/342259424",
+        "lat": 17.44954585,
+        "lon": 78.3466890884192,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 342259424,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/356230380",
+        "lat": 17.44374685,
+        "lon": 78.35875613758431,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 356230380,
+        "name": null,
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/361413333",
+        "lat": 17.43741435,
+        "lon": 78.35227945,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 361413333,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/361413334",
+        "lat": 17.4369829,
+        "lon": 78.35192021229736,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 361413334,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/361413335",
+        "lat": 17.43635125,
+        "lon": 78.3529647,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 361413335,
+        "name": null,
+        "proxy_types": {
+            "leisure": "garden"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/361413336",
+        "lat": 17.4366539,
+        "lon": 78.35318982158867,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 361413336,
+        "name": null,
+        "proxy_types": {
+            "leisure": "garden"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/361514318",
+        "lat": 17.440696449999997,
+        "lon": 78.35103616032485,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 361514318,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/361514319",
+        "lat": 17.4513661,
+        "lon": 78.36100218115087,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 361514319,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/361514320",
+        "lat": 17.4471373,
+        "lon": 78.36556105213154,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 361514320,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/362010502",
+        "lat": 17.44447,
+        "lon": 78.3687918,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 362010502,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/362010503",
+        "lat": 17.4470058,
+        "lon": 78.3668196418889,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 362010503,
+        "name": null,
+        "proxy_types": {
+            "leisure": "garden"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/362010504",
+        "lat": 17.44730175,
+        "lon": 78.36786969150913,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 362010504,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/362010505",
+        "lat": 17.447598149999997,
+        "lon": 78.36752414248392,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 362010505,
+        "name": null,
+        "proxy_types": {
+            "leisure": "garden"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/362010506",
+        "lat": 17.4512355,
+        "lon": 78.36079825,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 362010506,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/362010507",
+        "lat": 17.450916999999997,
+        "lon": 78.36113570453514,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 362010507,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/384825768",
+        "lat": 17.4403993,
+        "lon": 78.3449549,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 384825768,
+        "name": null,
+        "proxy_types": {
+            "amenity": "community_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/384825769",
+        "lat": 17.4402287,
+        "lon": 78.34533049999999,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 384825769,
+        "name": null,
+        "proxy_types": {
+            "leisure": "swimming_pool"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/384825770",
+        "lat": 17.4405361,
+        "lon": 78.34520789250223,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 384825770,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/384827009",
+        "lat": 17.44297435,
+        "lon": 78.3460994711325,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 384827009,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/384827010",
+        "lat": 17.44319255,
+        "lon": 78.34568302626187,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 384827010,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/384827011",
+        "lat": 17.443353950000002,
+        "lon": 78.3452911,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 384827011,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/416947060",
+        "lat": 17.45902975,
+        "lon": 78.35510504660652,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 416947060,
+        "name": null,
+        "proxy_types": {
+            "amenity": "ranger_station"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/466872240",
+        "lat": 17.4412995,
+        "lon": 78.3592889021985,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 466872240,
+        "name": "Bawarchi",
+        "proxy_types": {
+            "amenity": "restaurant"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/475684936",
+        "lat": 17.43619075,
+        "lon": 78.34963441836253,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 475684936,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/475684937",
+        "lat": 17.43608225,
+        "lon": 78.34985148042215,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 475684937,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/475684938",
+        "lat": 17.4359335,
+        "lon": 78.35014915,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 475684938,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/540025631",
+        "lat": 17.4479777,
+        "lon": 78.3479089238377,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 540025631,
+        "name": "Amphitheater",
+        "proxy_types": {
+            "amenity": "theatre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/540025632",
+        "lat": 17.44662505,
+        "lon": 78.34935469649977,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 540025632,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/540025633",
+        "lat": 17.447392100000002,
+        "lon": 78.34919040655791,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 540025633,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/540025634",
+        "lat": 17.44594885,
+        "lon": 78.34714638270577,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 540025634,
+        "name": "Bolledupati Sitaram and Brothers (BSB) Canteen",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/543840928",
+        "lat": 17.444299700000002,
+        "lon": 78.36025583991156,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 543840928,
+        "name": "GHMC Park",
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/543840929",
+        "lat": 17.445209300000002,
+        "lon": 78.36057551614704,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 543840929,
+        "name": "JV Colony Park",
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/558979476",
+        "lat": 17.4355398,
+        "lon": 78.3610897353195,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 558979476,
+        "name": "SVK Stadium",
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/558979477",
+        "lat": 17.43517595,
+        "lon": 78.36077671227898,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 558979477,
+        "name": null,
+        "proxy_types": {
+            "leisure": "swimming_pool"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/559183200",
+        "lat": 17.434989700000003,
+        "lon": 78.35975154042211,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 559183200,
+        "name": "Crag Studio( Rock Climbing Gym )",
+        "proxy_types": {
+            "leisure": "fitness_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/559328864",
+        "lat": 17.43671415,
+        "lon": 78.3612760928464,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 559328864,
+        "name": "Center for Good Governence",
+        "proxy_types": {
+            "office": "government"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/561432494",
+        "lat": 17.442593199999997,
+        "lon": 78.35424226543145,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 561432494,
+        "name": "Gachibowli Park",
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/613098043",
+        "lat": 17.446246799999997,
+        "lon": 78.34418324598047,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 613098043,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/625492902",
+        "lat": 17.4445597,
+        "lon": 78.36584481774193,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 625492902,
+        "name": null,
+        "proxy_types": {
+            "leisure": "swimming_pool"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/626328382",
+        "lat": 17.44343715,
+        "lon": 78.3537547678399,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 626328382,
+        "name": "Gachibowli Police station",
+        "proxy_types": {
+            "amenity": "police"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/626343262",
+        "lat": 17.4443715,
+        "lon": 78.35257718918817,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 626343262,
+        "name": "IDBI Bank",
+        "proxy_types": {
+            "amenity": "bank"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/634841300",
+        "lat": 17.44486575,
+        "lon": 78.34252630053062,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 634841300,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/639403214",
+        "lat": 17.4476529,
+        "lon": 78.34739763340954,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 639403214,
+        "name": "Parijaat Nivas (New Girls Hostel) B Block",
+        "proxy_types": {
+            "amenity": "student_accommodation"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/639403215",
+        "lat": 17.44737125,
+        "lon": 78.34714414999999,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 639403215,
+        "name": "Parijaat Nivas (New Girls Hostel) B Block",
+        "proxy_types": {
+            "amenity": "student_accommodation"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/639403216",
+        "lat": 17.447043999999998,
+        "lon": 78.3468503,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 639403216,
+        "name": "Parijaat Nivas (New Girls Hostel) A Block",
+        "proxy_types": {
+            "amenity": "student_accommodation"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/651047288",
+        "lat": 17.44783665,
+        "lon": 78.3464487027298,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 651047288,
+        "name": null,
+        "proxy_types": {
+            "leisure": "swimming_pool"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/665330878",
+        "lat": 17.446222650000003,
+        "lon": 78.34413099845125,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 665330878,
+        "name": "GMC Balayogi Athletic Stadium",
+        "proxy_types": {
+            "leisure": "stadium"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/670652453",
+        "lat": 17.44039295,
+        "lon": 78.3625004,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 670652453,
+        "name": "Quiet Lands Greenery",
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/670652457",
+        "lat": 17.441020899999998,
+        "lon": 78.3624131694953,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 670652457,
+        "name": "Quiet Lands Park",
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/692521419",
+        "lat": 17.44800095,
+        "lon": 78.35995780050615,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 692521419,
+        "name": null,
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/740697717",
+        "lat": 17.4600686,
+        "lon": 78.3575439648275,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 740697717,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/749704117",
+        "lat": 17.435772800000002,
+        "lon": 78.36102222775926,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 749704117,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/758650505",
+        "lat": 17.4469907,
+        "lon": 78.35617411519691,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 758650505,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/759760236",
+        "lat": 17.4585166,
+        "lon": 78.35507609632236,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 759760236,
+        "name": null,
+        "proxy_types": {
+            "amenity": "cinema"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/782300587",
+        "lat": 17.446449100000002,
+        "lon": 78.36890519221859,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 782300587,
+        "name": "MAQ Software",
+        "proxy_types": {
+            "office": "company"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/793742731",
+        "lat": 17.44692635,
+        "lon": 78.3532793541677,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 793742731,
+        "name": "Am- Pm cafe",
+        "proxy_types": {
+            "amenity": "cafe"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/852380431",
+        "lat": 17.449001199999998,
+        "lon": 78.36192538829374,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 852380431,
+        "name": "Hyderabad Dog Park",
+        "proxy_types": {
+            "leisure": "dog_park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/852385932",
+        "lat": 17.4489924,
+        "lon": 78.36195395116901,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 852385932,
+        "name": null,
+        "proxy_types": {
+            "leisure": "playground"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/859672869",
+        "lat": 17.44352855,
+        "lon": 78.35351661686468,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 859672869,
+        "name": null,
+        "proxy_types": {
+            "amenity": "police"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/860519335",
+        "lat": 17.4423855,
+        "lon": 78.36828510000001,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 860519335,
+        "name": null,
+        "proxy_types": {
+            "leisure": "swimming_pool"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/873970361",
+        "lat": 17.4420479,
+        "lon": 78.35138082268678,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 873970361,
+        "name": "Jawaharlal Nehru Institute of Banking and Finance",
+        "proxy_types": {
+            "amenity": "college"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/874004435",
+        "lat": 17.44643635,
+        "lon": 78.3444087412609,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 874004435,
+        "name": "Sports Authority of Telangana",
+        "proxy_types": {
+            "leisure": "sports_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/879585632",
+        "lat": 17.4439368,
+        "lon": 78.3554687590364,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 879585632,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/879585634",
+        "lat": 17.44500335,
+        "lon": 78.35578522472468,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 879585634,
+        "name": "Sandhya Convention By Nimantran",
+        "proxy_types": {
+            "amenity": "community_centre"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/881874401",
+        "lat": 17.44968215,
+        "lon": 78.3563259114693,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 881874401,
+        "name": null,
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/903286905",
+        "lat": 17.44142145,
+        "lon": 78.34563744694591,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 903286905,
+        "name": "Lotus park",
+        "proxy_types": {
+            "leisure": "park"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/925874380",
+        "lat": 17.435257049999997,
+        "lon": 78.36039739360308,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 925874380,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1054043092",
+        "lat": 17.45558305,
+        "lon": 78.3602103,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1054043092,
+        "name": null,
+        "proxy_types": {
+            "amenity": "shelter"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1303451263",
+        "lat": 17.436902099999998,
+        "lon": 78.35289774780223,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1303451263,
+        "name": "Brahma Kumari Santi Sarowar",
+        "proxy_types": {
+            "amenity": "social_facility"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1328436102",
+        "lat": 17.4442342,
+        "lon": 78.3542592564819,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1328436102,
+        "name": null,
+        "proxy_types": {
+            "amenity": "fuel"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1369711074",
+        "lat": 17.459283149999997,
+        "lon": 78.35711908819783,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1369711074,
+        "name": "palapitta cycle room",
+        "proxy_types": {
+            "amenity": "bicycle_parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1459903876",
+        "lat": 17.44585955,
+        "lon": 78.34704479999999,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1459903876,
+        "name": "Badugu David's Canteen",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1460129001",
+        "lat": 17.44798925,
+        "lon": 78.34762866698262,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1460129001,
+        "name": "Juice Canteen",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1460129003",
+        "lat": 17.4478355,
+        "lon": 78.3482549040204,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1460129003,
+        "name": "Open Air Gym",
+        "proxy_types": {
+            "leisure": "fitness_station"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1460129004",
+        "lat": 17.44833285,
+        "lon": 78.3481204975329,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1460129004,
+        "name": "Bakul Mess",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1549736303",
+        "lat": 17.445744750000003,
+        "lon": 78.34633769660016,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1549736303,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1549736304",
+        "lat": 17.4458889,
+        "lon": 78.34613016772212,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1549736304,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1561663004",
+        "lat": 17.444703150000002,
+        "lon": 78.34974812203635,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1561663004,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573853374",
+        "lat": 17.4451079,
+        "lon": 78.3456505,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573853374,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573853395",
+        "lat": 17.44598905,
+        "lon": 78.34603149149423,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573853395,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573855584",
+        "lat": 17.449215600000002,
+        "lon": 78.34580065766013,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573855584,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573859667",
+        "lat": 17.44694995,
+        "lon": 78.34724925,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573859667,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573859672",
+        "lat": 17.447559050000002,
+        "lon": 78.34780458737549,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573859672,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573861043",
+        "lat": 17.4482243,
+        "lon": 78.34851882557211,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573861043,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573861044",
+        "lat": 17.44837755,
+        "lon": 78.34867526061262,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573861044,
+        "name": null,
+        "proxy_types": {
+            "leisure": "pitch"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573861047",
+        "lat": 17.4454174,
+        "lon": 78.35131197205882,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573861047,
+        "name": null,
+        "proxy_types": {
+            "amenity": "parking"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573875917",
+        "lat": 17.447199949999998,
+        "lon": 78.34718399292407,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573875917,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573887393",
+        "lat": 17.4461363,
+        "lon": 78.34921749326315,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573887393,
+        "name": "Vindhya Canteen",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1573887394",
+        "lat": 17.446198000000003,
+        "lon": 78.34910110000001,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1573887394,
+        "name": "Chaat Canteen",
+        "proxy_types": {
+            "amenity": "fast_food"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584435508",
+        "lat": 17.44546105,
+        "lon": 78.34596684657635,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584435508,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584435509",
+        "lat": 17.4454567,
+        "lon": 78.34590374847562,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584435509,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584893720",
+        "lat": 17.445055500000002,
+        "lon": 78.3464398,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584893720,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584894818",
+        "lat": 17.444995300000002,
+        "lon": 78.34644332286587,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584894818,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584920311",
+        "lat": 17.44453965,
+        "lon": 78.3460214522477,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584920311,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584923790",
+        "lat": 17.444535549999998,
+        "lon": 78.34595818072728,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584923790,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584942307",
+        "lat": 17.445003800000002,
+        "lon": 78.34548162286586,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584942307,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584942308",
+        "lat": 17.44494365,
+        "lon": 78.34548512705793,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584942308,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584968803",
+        "lat": 17.4454918,
+        "lon": 78.3458149117831,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584968803,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584968832",
+        "lat": 17.44508225,
+        "lon": 78.34543717355695,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584968832,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584986576",
+        "lat": 17.4449127,
+        "lon": 78.34648417437887,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584986576,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1584986594",
+        "lat": 17.44450405,
+        "lon": 78.34610930917498,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1584986594,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434151",
+        "lat": 17.44546105,
+        "lon": 78.34596684657635,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434151,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434152",
+        "lat": 17.44546105,
+        "lon": 78.34596684657635,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434152,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434153",
+        "lat": 17.44546105,
+        "lon": 78.34596684657635,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434153,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434154",
+        "lat": 17.4454567,
+        "lon": 78.34590374847562,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434154,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434155",
+        "lat": 17.4454567,
+        "lon": 78.34590374847562,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434155,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434156",
+        "lat": 17.4454567,
+        "lon": 78.34590374847562,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434156,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434265",
+        "lat": 17.445055500000002,
+        "lon": 78.3464398,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434265,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434266",
+        "lat": 17.445055500000002,
+        "lon": 78.3464398,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434266,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434267",
+        "lat": 17.445055500000002,
+        "lon": 78.3464398,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434267,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434304",
+        "lat": 17.444995300000002,
+        "lon": 78.34644332286587,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434304,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434305",
+        "lat": 17.444995300000002,
+        "lon": 78.34644332286587,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434305,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434306",
+        "lat": 17.444995300000002,
+        "lon": 78.34644332286587,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434306,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434343",
+        "lat": 17.44453965,
+        "lon": 78.3460214522477,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434343,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434344",
+        "lat": 17.44453965,
+        "lon": 78.3460214522477,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434344,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434345",
+        "lat": 17.44453965,
+        "lon": 78.3460214522477,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434345,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434382",
+        "lat": 17.444535549999998,
+        "lon": 78.34595818072728,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434382,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434383",
+        "lat": 17.444535549999998,
+        "lon": 78.34595818072728,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434383,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434384",
+        "lat": 17.444535549999998,
+        "lon": 78.34595818072728,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434384,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434421",
+        "lat": 17.445003800000002,
+        "lon": 78.34548162286586,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434421,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434422",
+        "lat": 17.445003800000002,
+        "lon": 78.34548162286586,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434422,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434423",
+        "lat": 17.445003800000002,
+        "lon": 78.34548162286586,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434423,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434424",
+        "lat": 17.44494365,
+        "lon": 78.34548512705793,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434424,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434425",
+        "lat": 17.44494365,
+        "lon": 78.34548512705793,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434425,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434426",
+        "lat": 17.44494365,
+        "lon": 78.34548512705793,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434426,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434469",
+        "lat": 17.4454918,
+        "lon": 78.3458149117831,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434469,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434470",
+        "lat": 17.4454918,
+        "lon": 78.3458149117831,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434470,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434471",
+        "lat": 17.4454918,
+        "lon": 78.3458149117831,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434471,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434550",
+        "lat": 17.44508225,
+        "lon": 78.34543717355695,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434550,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434551",
+        "lat": 17.44508225,
+        "lon": 78.34543717355695,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434551,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434552",
+        "lat": 17.44508225,
+        "lon": 78.34543717355695,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434552,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434556",
+        "lat": 17.4449127,
+        "lon": 78.34648417437887,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434556,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434557",
+        "lat": 17.4449127,
+        "lon": 78.34648417437887,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434557,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434558",
+        "lat": 17.4449127,
+        "lon": 78.34648417437887,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434558,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434604",
+        "lat": 17.44450405,
+        "lon": 78.34610930917498,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434604,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434605",
+        "lat": 17.44450405,
+        "lon": 78.34610930917498,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434605,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    },
+    {
+        "id": "way/1585434606",
+        "lat": 17.44450405,
+        "lon": 78.34610930917498,
+        "source": "OpenStreetMap",
+        "osm_type": "way",
+        "osm_id": 1585434606,
+        "name": null,
+        "proxy_types": {
+            "amenity": "toilets"
+        },
+        "data_type": "mapped_activity_proxy"
+    }
+]
