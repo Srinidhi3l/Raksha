@@ -1,57 +1,61 @@
-# Raksha
+# Raksha – Safety-Aware Navigation
 
-Raksha is a safety-aware walking navigation app. It compares alternative
-routes and recommends the one with the best estimated safety score, based on
-streetlight coverage, nearby open shops and human activity.
+Raksha is a walking navigation app that helps users compare routes and choose a safer option based on available safety information.
 
 ## Features
-- Alternative walking routes between two points (OpenRouteService, OpenStreetMap data)
-- Safety scoring per route: lighting, activity, shops, overall score
-- Recommended (safest) route highlighted
-- Feedback form: rate a route and report poorly lit or isolated spots
-- SOS button: demo alert showing the user's coordinates (simulation only)
+- Shows different walking routes.
+- Compares routes using safety scores.
+- Highlights the recommended route.
+- Allows users to submit feedback.
+- Includes a demo SOS button.
 
-## Tech stack
-- Frontend: React, Vite, Leaflet, OpenStreetMap tiles
-- Backend: Flask, Flask-CORS
-- Routing: OpenRouteService
-- Safety data: OpenStreetMap-derived datasets for the Gachibowli / DLF Cyber City area
+## Technologies Used
+- **Frontend:** React, Vite, Leaflet
+- **Backend:** Python, Flask
+- **Maps:** OpenStreetMap
+- **Routing:** OpenRouteService
 
-## Project structure
-backend/    Flask API, routing, safety scoring, datasets
-frontend/   React app
+## Project Structure
+- `frontend/` – User interface and map.
+- `backend/` – APIs, route calculation and safety scoring.
 
-## How to run
+## How to Run
 
-### Backend
+**Backend**
+```bash
 cd backend
 python -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt
-Create backend/.env containing: ORS_KEY=your_openrouteservice_key
-python app.py
+```
 
-### Frontend
+Create a `.env` file inside `backend/`:
+```env
+ORS_KEY=your_api_key
+```
+
+Start the backend:
+```bash
+python app.py
+```
+
+**Frontend**
+
+Open another terminal:
+```bash
 cd frontend
 npm install
 npm run dev
+```
 
-The frontend expects the backend at http://localhost:5000
-(set in frontend/.env as VITE_API_BASE_URL).
-
-## API
-- POST /api/routes    { start_lat, start_lon, end_lat, end_lon } -> routes with safety scores
-- POST /api/feedback  { route_id, rating (1-5), note }           -> { status: "saved" }
-- POST /api/sos       { lat, lon }                               -> demo alert
-- GET  /api/health
+Open the local URL shown in the terminal.
 
 ## Limitations
-- Safety scores are estimates from sample data; they are not guarantees of safety.
-- Coverage is limited to a 1.5 km radius around DLF Cyber City, Hyderabad.
-- Incident data is simulated and unverified.
-- The SOS feature is a simulation and does not contact any emergency service.
+- Safety scores are estimates, not guarantees.
+- Safety data is currently limited to the DLF Cyber City area.
+- SOS is only a demo and does not contact emergency services.
 
 ## Team
-srinidhi.a
-vignathi.b
-tejasri.m
+- Srinidhi
+- Vignathi
+- Tejasri
