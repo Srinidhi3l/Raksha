@@ -52,4 +52,6 @@ The frontend expects the backend at http://localhost:5000
 - The SOS feature is a simulation and does not contact any emergency service.
 
 ## Team
-Add your names and roles here.
+srinidhi.a
+vignathi.b
+tejasri.m
