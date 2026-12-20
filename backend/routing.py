@@ -1,5 +1,4 @@
 
-
 import os
 import re
 import requests
@@ -78,56 +77,112 @@ def geocode(place):
     raise Exception(f"Place not found: {place}")
 
 
-def get_routes(start, end):
-
-    # start and end are (longitude, latitude)
-
-    if not ORS_KEY:
-        raise Exception("ORS_KEY is missing from the .env file.")
-
+def _ors_post(coordinates, alternatives=False):
     url = ORS_BASE + "/v2/directions/foot-walking/geojson"
+    body = {"coordinates": [list(c) for c in coordinates]}
 
-    body = {
-        "coordinates": [
-            list(start),
-            list(end)
-        ],
-        "alternative_routes": {
+    if alternatives:
+        body["alternative_routes"] = {
             "target_count": 3,
-            "weight_factor": 1.6,
-            "share_factor": 0.6
+            "weight_factor": 2.0,
+            "share_factor": 0.8
         }
-    }
 
     r = requests.post(
         url,
         json=body,
-        headers={
-            "Authorization": ORS_KEY
-        },
-        timeout=30
+        headers={"Authorization": ORS_KEY},
+        timeout=25
     )
 
     if r.status_code != 200:
-        raise Exception(
-            f"ORS {r.status_code}: {r.text[:300]}"
-        )
+        return None, f"ORS {r.status_code}: {r.text[:200]}"
 
-    data = r.json()
+    return r.json().get("features", []), None
+
+
+def _to_route(feature):
+    s = feature["properties"]["summary"]
+
+    return {
+        "distance": round(s["distance"] / 1000, 2),
+        "duration": round(s["duration"] / 60),
+        "coords": [
+            [lat, lon]
+            for lon, lat in feature["geometry"]["coordinates"]
+        ],
+    }
+
+
+def _overlap(a, b):
+    sa = {
+        (round(p[0], 4), round(p[1], 4))
+        for p in a["coords"]
+    }
+
+    sb = {
+        (round(p[0], 4), round(p[1], 4))
+        for p in b["coords"]
+    }
+
+    return len(sa & sb) / max(1, min(len(sa), len(sb)))
+
+
+def get_routes(start, end):          # start, end = (lon, lat)
     routes = []
 
-    for i, f in enumerate(data["features"], start=1):
+    # 1) ORS alternatives with looser settings
+    features, error = _ors_post([start, end], alternatives=True)
 
-        s = f["properties"]["summary"]
+    if features is None:
+        # Some setups reject alternatives, so try a plain route
+        features, error = _ors_post([start, end])
 
-        routes.append({
-            "route_id": i,
-            "distance": round(s["distance"] / 1000, 2),
-            "duration": round(s["duration"] / 60),
-            "coords": [
-                [lat, lon]
-                for lon, lat in f["geometry"]["coordinates"]
-            ]
-        })
+    if features is None:
+        raise Exception(error)
+
+    routes = [_to_route(f) for f in features]
+
+    # 2) If fewer than 3, add detour routes through a point left and right of the middle
+    if len(routes) < 3:
+        dx, dy = end[0] - start[0], end[1] - start[1]
+        length = (dx ** 2 + dy ** 2) ** 0.5 or 1e-9
+        mid = (
+            (start[0] + end[0]) / 2,
+            (start[1] + end[1]) / 2
+        )
+
+        for side in (1, -1):
+            if len(routes) >= 3:
+                break
+
+            offset = 0.3 * length
+
+            via = (
+                mid[0] + side * (-dy / length) * offset,
+                mid[1] + side * (dx / length) * offset
+            )
+
+            feats, _ = _ors_post([start, via, end])
+
+            if not feats:
+                continue
+
+            cand = _to_route(feats[0])
+            shortest = min(r["distance"] for r in routes)
+
+            too_long = cand["distance"] > 2.0 * shortest
+            too_similar = any(
+                _overlap(cand, r) > 0.8
+                for r in routes
+            )
+
+            if not too_long and not too_similar:
+                routes.append(cand)
+
+    routes.sort(key=lambda r: r["distance"])
+
+    for i, r in enumerate(routes, start=1):
+        r["route_id"] = i
 
     return routes

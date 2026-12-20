@@ -1,3 +1,4 @@
+
 import { ArrowUpRight, Clock3, Route as RouteIcon, ShieldCheck } from "lucide-react";
 
 export default function RouteCard({ route, selected, onSelect }) {
@@ -17,7 +18,7 @@ export default function RouteCard({ route, selected, onSelect }) {
         <span><ShieldCheck size={15} /> Safety score</span>
       </div>
       <ul className="factor-list">
-        {route.factors.map((factor) => <li key={factor}>{factor}</li>)}
+        {(route.factors || []).map((factor) => <li key={factor}>{factor}</li>)}
       </ul>
       <button className={selected ? "secondary-button selected-button" : "secondary-button"} onClick={onSelect} type="button">
         {selected ? "Selected route" : "Choose this route"} <ArrowUpRight size={16} />

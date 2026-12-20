@@ -8,7 +8,8 @@ import {
   Users,
   Sun,
   Info,
-  Leaf
+  Leaf,
+  MapPin
 } from "lucide-react";
 
 import SearchBar from "./components/SearchBar.jsx";
@@ -21,10 +22,11 @@ import "./App.css";
 
 export default function App() {
   const [source, setSource] = useState("DLF Cyber City");
-  const [destination, setDestination] = useState("Cyber City");
+  const [destination, setDestination] = useState("");
 
   const [routes, setRoutes] = useState([]);
   const [selectedRouteId, setSelectedRouteId] = useState(null);
+  const [userLocation, setUserLocation] = useState(null);
 
   const [loading, setLoading] = useState(false);
   const [notice, setNotice] = useState(
@@ -44,8 +46,10 @@ export default function App() {
         throw new Error("The backend returned no routes.");
       }
 
+      const best = data.routes.find((r) => r.recommended) || data.routes[0];
+
       setRoutes(data.routes);
-      setSelectedRouteId(data.routes[0].route_id);
+      setSelectedRouteId(best.route_id);
       setNotice("Routes loaded from the backend.");
 
     } catch (error) {
@@ -56,6 +60,33 @@ export default function App() {
     } finally {
       setLoading(false);
     }
+  }
+
+  function handleUseLocation() {
+    if (!navigator.geolocation) {
+      setNotice("Your browser does not support GPS location.");
+      return;
+    }
+
+    setNotice("Getting your location...");
+
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        const lat = position.coords.latitude;
+        const lon = position.coords.longitude;
+
+        setUserLocation([lat, lon]);
+        setSource(`${lat.toFixed(5)}, ${lon.toFixed(5)}`);
+
+        setNotice(
+          "Using your current location as the start. Safety scores are only meaningful near DLF Cyber City, where our sample data is."
+        );
+      },
+      (error) => {
+        setNotice(`Could not get your location: ${error.message}`);
+      },
+      { enableHighAccuracy: true, timeout: 10000 }
+    );
   }
 
   async function handleFeedback(data) {
@@ -179,6 +210,27 @@ export default function App() {
               loading={loading}
             />
 
+            <button
+              type="button"
+              className="locate-button"
+              onClick={handleUseLocation}
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "8px",
+                margin: "10px 0",
+                padding: "10px 14px",
+                borderRadius: "999px",
+                border: "1px solid #B0E454",
+                background: "transparent",
+                color: "inherit",
+                cursor: "pointer",
+              }}
+            >
+              <MapPin size={16} />
+              Use my current location
+            </button>
+
             <div className="safety-note">
               <Info size={17} />
 
@@ -197,6 +249,7 @@ export default function App() {
             <MapView
               routes={routes}
               selectedRouteId={selectedRouteId}
+              userLocation={userLocation}
             />
           </div>
 

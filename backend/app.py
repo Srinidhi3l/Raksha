@@ -8,6 +8,7 @@ from routing import geocode, get_routes
 try:
     from safety import score_route as get_safety
     print("Using REAL safety scoring from safety.py")
+
 except ImportError as e:
     print("WARNING: safety.py not loaded, using FAKE random scores:", e)
     import random
@@ -23,6 +24,7 @@ except ImportError as e:
 
 try:
     from safety import save_feedback
+
 except ImportError:
     save_feedback = None
 
@@ -38,12 +40,19 @@ def health():
 
 def get_point(body, names):
     # names like ("start", "source", "origin", "from")
+
     for name in names:
         v = body.get(name)
 
         if isinstance(v, dict):
-            lat = next((v[k] for k in ("lat", "latitude") if k in v), None)
-            lon = next((v[k] for k in ("lon", "lng", "longitude") if k in v), None)
+            lat = next(
+                (v[k] for k in ("lat", "latitude") if k in v),
+                None
+            )
+            lon = next(
+                (v[k] for k in ("lon", "lng", "longitude") if k in v),
+                None
+            )
 
             if lat is not None and lon is not None:
                 return (float(lon), float(lat))
@@ -53,7 +62,10 @@ def get_point(body, names):
 
     for name in names:
         lat = body.get(name + "_lat")
-        lon = body.get(name + "_lon", body.get(name + "_lng"))
+        lon = body.get(
+            name + "_lon",
+            body.get(name + "_lng")
+        )
 
         if lat is not None and lon is not None:
             return (float(lon), float(lat))
@@ -67,8 +79,15 @@ def routes():
         body = request.get_json(silent=True) or {}
         print("ROUTES REQUEST BODY:", body)
 
-        start = get_point(body, ("start", "source", "origin", "from"))
-        end = get_point(body, ("end", "destination", "dest", "to"))
+        start = get_point(
+            body,
+            ("start", "source", "origin", "from")
+        )
+
+        end = get_point(
+            body,
+            ("end", "destination", "dest", "to")
+        )
 
         if start is None or end is None:
             return jsonify({
@@ -76,15 +95,26 @@ def routes():
                 + ", ".join(body.keys())
             }), 400
 
+        # Check whether start and destination are identical
+        if start == end:
+            return jsonify({
+                "error": "Start and destination are the same place."
+            }), 400
+
         result = get_routes(start, end)
 
         if not result:
-            return jsonify({"error": "No routes found between these points"}), 404
+            return jsonify({
+                "error": "No routes found between these points"
+            }), 404
 
         for r in result:
             r.update(get_safety(r["coords"]))
 
-        best = max(result, key=lambda r: r["safety_score"])
+        best = max(
+            result,
+            key=lambda r: r["safety_score"]
+        )
 
         for r in result:
             r["recommended"] = (r is best)
@@ -101,19 +131,32 @@ def feedback():
 
     try:
         rating = int(body.get("rating"))
+
     except (TypeError, ValueError):
-        return jsonify({"error": "rating must be a number from 1 to 5"}), 400
+        return jsonify({
+            "error": "rating must be a number from 1 to 5"
+        }), 400
 
     if not 1 <= rating <= 5:
-        return jsonify({"error": "rating must be a number from 1 to 5"}), 400
+        return jsonify({
+            "error": "rating must be a number from 1 to 5"
+        }), 400
 
     if save_feedback is None:
-        return jsonify({"error": "feedback module not available"}), 500
+        return jsonify({
+            "error": "feedback module not available"
+        }), 500
 
-    ok = save_feedback(body.get("route_id"), rating, body.get("note", ""))
+    ok = save_feedback(
+        body.get("route_id"),
+        rating,
+        body.get("note", "")
+    )
 
     if not ok:
-        return jsonify({"error": "could not save feedback"}), 500
+        return jsonify({
+            "error": "could not save feedback"
+        }), 500
 
     return jsonify({"status": "saved"})
 
@@ -125,8 +168,11 @@ def sos():
     try:
         lat = float(body.get("lat"))
         lon = float(body.get("lon"))
+
     except (TypeError, ValueError):
-        return jsonify({"error": "lat and lon are required"}), 400
+        return jsonify({
+            "error": "lat and lon are required"
+        }), 400
 
     return jsonify({
         "status": "demo_alert",
